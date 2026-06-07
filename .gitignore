@@ -1,0 +1,5 @@
+datosIn/
+__pycache__/
+.streamlit/
+.venv/
+.vscode/

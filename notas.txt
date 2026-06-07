@@ -1,0 +1,8 @@
+Activar entorno virtual:
+
+    .venv\Scripts\Activate.ps1
+
+
+
+PENDIENTE:
+- Comprobar como quedan los botones en el movil, y añadir más.
